@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+backend/.env
+
+# Builds / DB
+frontend/dist/
+backend/app.db
+*.sqlite3
+
+# Tooling
+.vscode/
+.idea/
+.DS_Store
+*.db
+cloudflared.exe

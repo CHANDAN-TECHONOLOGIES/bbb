@@ -1,0 +1,20 @@
+# Python / dev artifacts not needed in the serverless bundle
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases & secrets (use Vercel env vars instead)
+.env
+*.db
+
+# Tests & docs
+/tests/
+*.md
+
+# Uploaded media stays local-only; use external storage in production
+/uploads/*
+!uploads/.gitkeep
